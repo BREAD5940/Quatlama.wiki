@@ -74,7 +74,7 @@ Choosing wire is… complicated. Some big considerations include insulation colo
 Here’s what 5940 tries to use
 
 ```
-                              AWG       IN.TYP       TIN       STRND      ZPCRD
+                              AWG     Insulation    Tinned    Strand Ct.  Zip Cord
 Motor Power:                  12       Silicone     Either      >500       Yes
 Low Power/Signal:             22         PVC        Either      >20    Yes (Can Twisted)
 Mid Power (20A):              18         PVC        Either      >30        Yes
