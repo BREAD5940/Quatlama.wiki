@@ -1,9 +1,9 @@
 # General Wiring Rules
 All of our decisions with regard to wiring follow the same basic set of rules to maximize reliability. These rules are summarized below.
-Connections are the weakest part of a wire run, use as few connections as reasonable.
-Nothing will be perfect the first time, leave slack and run wires in places which makes them relatively easy to remove or change.
-Avoid Soldering for bigger wires - as wires smaller than 22 AWG, soldering might be needed, but for 12 AWG power wires and signals/CAN, connectors should be used.
-Make things easy to inspect. The more people look at things, the less likely an error is to slip by.
+- Connections are the weakest part of a wire run, use as few connections as reasonable.
+- Nothing will be perfect the first time, leave slack and run wires in places which makes them relatively easy to remove or change.
+- Avoid Soldering for bigger wires - as wires smaller than 22 AWG, soldering might be needed, but for 12 AWG power wires and signals/CAN, connectors should be used.
+- Make things easy to inspect. The more people look at things, the less likely an error is to slip by.
 # Making Connections - Low Power / Signals
 ## Insulation Displacement Connectors
 
