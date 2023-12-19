@@ -67,6 +67,48 @@ In order to install a WAGO 221 series connector, the wire must first be striped.
 
 ![Instructions given by WAGO for usage of 221 series connectors](https://github.com/BREAD5940/Quatlama/blob/main/Images/Electronics%20and%20Control%20System/221-instructions.png)
 
+# Making Connections - Kraken
+This year, we are experimenting with ring terminals to connect power and CAN to kraken motors. We purchased a [genuine molex crimper](https://www.digikey.com/en/products/detail/molex/0640160037/821379?_ga=2.32419006.1608491574.1699307985-614969658.1695614672&_gac=1.150553284.1696221986.CjwKCAjwseSoBhBXEiwA9iZtxkbLU-JVjzTEMlLRs6gu5mHv1FaQLi8_Gj6-klyj2pIP1erdiRdPcRoCemYQAvD_BwE). Using ring terminals with krakens will allow us to pre-fabricate our drivebase CAN loop, and extra-long power pigtails which have zero additional connections. We hope this will offer further improvements in reliability.
+
+## Kraken Power
+Along with the crimper, we purchased [10-12 AWG ring terminals](https://www.digikey.com/en/products/detail/molex/0190700143/279087). These are designed to function with the crimper we purchased. If you choose to use a different crimper system, ensure your crimper matches the terminations you use explicitly.
+
+### Usage
+Begin by stripping the end of your wire. We experimented with the 10AWG wire we had on hand and found that 16mm is an appropriate length to strip.
+
+<img src="https://github.com/BREAD5940/Quatlama/blob/main/Images/Electronics%20and%20Control%20System/stripped_10_ring.jpg" alt="Picture of wire with 12mm of insulation stripped" width="450"/>
+
+To determine the appropriate length of insulation to remove for your wire-termination combination, experiment until you have 1-2mm of wire extending out the tip of your termination when the wire is pushed fully in.
+
+<img src="https://github.com/BREAD5940/Quatlama/blob/main/Images/Electronics%20and%20Control%20System/in_ring_10_ring.jpg" alt="Picture of wire in uncrimped ring terminal with 2mm of wire extending out the tip." width="450"/>
+
+Once this is accomplished, orient the termination in the direction you want it and seat the assembly into the appropriate spot in your crimper. For the molex crimper, wires are inserted from the direction with colored dots, in the slot which is color coded to match the termination.
+
+<img src="https://github.com/BREAD5940/Quatlama/blob/main/Images/Electronics%20and%20Control%20System/ready_to_crimp_10_ring.jpg?raw=true" alt="picture of wire in ferrule, inside crimper." width="450"/>
+
+It should look like this from the other side.
+
+<img src="https://github.com/BREAD5940/Quatlama/blob/main/Images/Electronics%20and%20Control%20System/backside_ready_to_crimp_10_ring.jpg?raw=true" alt="idk man it's a picture" width="450"/>
+
+The molex crimper was preset so the ratchet release point for all three sizes produced quality terminations. Just squeeze until the crimper "pops" back out and you should get a nice crimp. It's important that you test your crimper and terminations a few times with these instructions to ensure it's set properly. Just put the ring terminal in a bench vice and give it some tugs - you should not be physically able to pull 10 or 12 AWG wire out of the termination. It should look like this when complete.
+
+<img src="https://github.com/BREAD5940/Quatlama/blob/main/Images/Electronics%20and%20Control%20System/completed_10_ring.jpg" alt="completed 10 AWG crimp" width="450"/>
+
+## Kraken CAN
+For kraken CAN wires, we follow the same process of
+* Determining the appropriate amount of wire to strip
+* Stripping the wire
+* Inserting the wire into the termination
+* Crimping the termination following the mfr instructions
+
+The only thing we do differently for CAN wires, is folding them over and inserting the folded wire into the ring terminal. We do this to ensure there is a continuous can wire all around the drive-train without any interruptions. We used [these ring terminals](https://www.digikey.com/en/products/detail/molex/0190700007/279073), and folded the wire like this.
+
+<img src="https://github.com/BREAD5940/Quatlama/blob/main/Images/Electronics%20and%20Control%20System/folded_can_for_ring.jpg" alt="CAN wire folded for crimp" width="450"/>
+
+And then put them into the termination like this.
+
+<img src="https://github.com/BREAD5940/Quatlama/blob/main/Images/Electronics%20and%20Control%20System/folded_can_in_ring.jpg" alt="CAN wire folded inside crimp" width="450"/>
+
 # Wire Selection
 Choosing wire is… complicated. Some big considerations include insulation color, strand count, wire gauge, insulation material, availability as zip cord, if the strands are tinned, and price. Zip cord is the name for wires which are sold as a pair who’s insulation is slightly melted together, this is convenient because the wires remain attached to one another but can easily be separated at the ends or even in the middle with fingernails or snips.
 
@@ -75,9 +117,10 @@ Here’s what 5940 tries to use
 
 ```
                               AWG     Insulation    Tinned    Strand Ct.  Zip Cord
-Motor Power:                  12       Silicone     Either      >500       Yes
+Swerve Drive Motor Power      10       Silicone     Either      >100     Ideally Yes
+Regular Motor Power:          12       Silicone     Either      >100         Yes
 Low Power/Signal:             22         PVC        Either      >20    Yes (Can Twisted)
-Mid Power (20A):              18         PVC        Either      >30        Yes
+Mid Power (20A):              18         PVC        Either      >30          Yes
 ````
 
-Basically, we use the wire gauge that’s legal for the things you’re connecting. We use silicone insulation for big wires, because the insulation is a big factor in flexibility and bend radius (which we want) but the copper itself is strong enough by itself to not be damaged by normal use. Use PVC insulation on smaller wires because it will limit the bending and stretching of the wire (because PVC is stiffer than silicone). Since we don’t solder very much, we don’t really care if the wire is tinned. Finally, for red and black power wire, we use zip cord, CAN needs to be twisted, and other signals can be individual spools. There are generally very few mid power wires on the robot, but when they exist it’s basically the same philosophy as small wires.
+Basically, we use the wire gauge that’s legal for the things we are connecting. We use silicone insulation for big wires, because the insulation is a big factor in flexibility and bend radius (which we want) but the copper itself is strong enough by itself to not be damaged by normal use. Use PVC insulation on smaller wires because it will limit the bending and stretching of the wire (because PVC is stiffer than silicone). Since we don’t solder very much, we don’t really care if the wire is tinned. Finally, for red and black power wire, we use zip cord, CAN needs to be twisted, and other signals can be individual spools. There are generally very few mid power wires on the robot, but when they exist it’s basically the same philosophy as small wires.
