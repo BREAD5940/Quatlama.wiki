@@ -1,5 +1,3 @@
-# 5940 Camera Lens Calibration Guide
-
 ## Intro
 Camera lens calibration is a crucial process that corrects for lens distortion and ensures accurate spatial measurements in computer vision. When a camera lens captures an image, it can introduce various types of distortion that affect the accuracy of measurements and 3D tracking. Through calibration, we create a mathematical model of these distortions, allowing PhotonVision (our vision software) to compensate for them and provide precise spatial measurements, particularly when working with AprilTag localization.
 
