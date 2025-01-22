@@ -62,7 +62,8 @@ Recording procedure:
 3. Save the video file with a name that clearly identifies the specific camera
 
 Attached below is a good example of what the video should look like:
-[https://drive.google.com/file/d/1aLhK3cXPQUxe845DFZqB3GR2U8DDXj4a/view?usp=sharing](Calibration Video Example)
+
+[https://drive.google.com/file/d/1aLhK3cXPQUxe845DFZqB3GR2U8DDXj4a/edit](https://drive.google.com/file/d/1aLhK3cXPQUxe845DFZqB3GR2U8DDXj4a/edit)
 
 ### Step 3: Software setup
 
